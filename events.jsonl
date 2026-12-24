@@ -1,0 +1,5 @@
+{"event_id":"evt-1","order_id":"ord-1","sku":"DEMO-1","quantity":2,"amount_minor":5000,"currency":"EUR","status":"pending"}
+{"event_id":"evt-2","order_id":"ord-1","sku":"DEMO-1","quantity":2,"amount_minor":5000,"currency":"EUR","status":"paid"}
+{"event_id":"evt-2","order_id":"ord-1","sku":"DEMO-1","quantity":2,"amount_minor":5000,"currency":"EUR","status":"paid"}
+{"event_id":"evt-3","order_id":"ord-2","sku":"DEMO-2","quantity":1,"amount_minor":1200,"currency":"EUR","status":"pending"}
+{"event_id":"evt-4","order_id":"ord-3","sku":"DEMO-1","quantity":1,"amount_minor":900,"currency":"EUR","status":"paid"}
